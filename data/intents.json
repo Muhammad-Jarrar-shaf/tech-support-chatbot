@@ -1,0 +1,138 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi",
+        "Hey",
+        "Good morning",
+        "Is anyone there"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi! What technical issue are you facing?"
+      ]
+    },
+
+    {
+      "tag": "password_reset",
+      "patterns": [
+        "I forgot my password",
+        "Reset my password",
+        "I cannot log in",
+        "Password isn't working",
+        "Help me recover my account"
+      ],
+      "responses": [
+        "Use the 'Forgot Password' option on the login page.",
+        "Please click 'Reset Password' to recover access."
+      ]
+    },
+
+    {
+      "tag": "wifi_issue",
+      "patterns": [
+        "My WiFi is not working",
+        "No internet connection",
+        "Laptop won't connect to WiFi",
+        "Internet is down",
+        "Cannot access the network"
+      ],
+      "responses": [
+        "Try restarting your router and reconnecting.",
+        "Ensure Airplane Mode is disabled and check your WiFi settings."
+      ]
+    },
+
+    {
+      "tag": "printer_issue",
+      "patterns": [
+        "Printer is offline",
+        "Cannot print documents",
+        "Printer not responding",
+        "Printer won't work",
+        "Printing problem"
+      ],
+      "responses": [
+        "Ensure the printer is powered on and connected.",
+        "Try removing and re-adding the printer."
+      ]
+    },
+
+    {
+      "tag": "software_installation",
+      "patterns": [
+        "How do I install software",
+        "Need help installing an application",
+        "Software installation failed",
+        "Can't install this program",
+        "Installation error"
+      ],
+      "responses": [
+        "Please run the installer as administrator.",
+        "Ensure your system meets the software requirements."
+      ]
+    },
+
+    {
+      "tag": "slow_computer",
+      "patterns": [
+        "My computer is very slow",
+        "Laptop performance is bad",
+        "PC keeps freezing",
+        "System is lagging",
+        "Computer takes too long to respond"
+      ],
+      "responses": [
+        "Try restarting your computer and closing unused applications.",
+        "Check your Task Manager for high resource usage."
+      ]
+    },
+
+    {
+      "tag": "account_locked",
+      "patterns": [
+        "My account is locked",
+        "I got locked out",
+        "Cannot access my account",
+        "Unlock my account",
+        "Account access denied"
+      ],
+      "responses": [
+        "Please contact your administrator to unlock the account.",
+        "Try resetting your password if available."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Appreciate it",
+        "That helped",
+        "Great thanks"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Talk to you later",
+        "Have a nice day"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "Take care!"
+      ]
+    }
+  ]
+}
